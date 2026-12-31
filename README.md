@@ -1,5 +1,8 @@
 # Garagem BR: Duelo de Clássicos
 
+> 🎮 **Jogar online (GitHub Pages):** [https://neylemkeunesp.github.io/garagem-br/](https://neylemkeunesp.github.io/garagem-br/)
+
+
 Jogo de cartas web para a família (2–4 jogadores, ideal para 4) sobre carros vendidos no Brasil entre 1970 e 1990. Inspirado no clima do **Super Trunfo** (Grow, 1977), mas com nome, identidade e regras próprias — sem vínculo com a marca ou com as montadoras.
 
 Por padrão, **o Jogador 1 é humano (você)** e os demais jogadores são **IAs 🤖** que jogam sozinhas. Toda partida nova começa pelo primeiro jogador humano da mesa. Na montagem da mesa dá para alternar qualquer assento (2, 3, 4) entre 🤖 IA e 👤 Humano para partidas mistas; quando há mais de um humano, usa o modo **passa-e-joga** com cortina de privacidade entre turnos. Partida rápida (~15–25 minutos), sem backend, sem contas e sem anúncios.
