@@ -1,0 +1,38 @@
+# Créditos das fotos
+
+As fotos exibidas nas cartas são reproduções redimensionadas e recortadas de arquivos do Wikimedia Commons, licenciadas sob as licenças abaixo. Para os termos completos de cada licença, consulte a página do arquivo correspondente.
+
+- **1A (Chevrolet Chevette)** — Rodrigo de Almeida Fraga de Oliveira (CC BY 3.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Early_brazilian_Chevrolet_Chevette_in_turquoise.jpg)
+- **1B (Fiat 147 L)** — Prefeitura Municipal Itanhaém from Itanhaém, Brasil (CC BY 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Early_Fiat_147_Itanha%C3%A9m.jpg)
+- **1C (VW Fusca 1300)** — Toshinoce (CC BY-SA 4.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:VW_Sedan_Fusca_1300_1972_with_mangels_wheels.jpg)
+- **1D (Dodge Charger R/T)** — João Carlos Munhoz Pizzinato (CC BY-SA 3.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:1971_Dodge_Charger_BR.jpg)
+- **2A (Chevrolet Opala SS)** — Niemann333 (CC BY-SA 4.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Chevrolet_Opala_SS_1976.jpg)
+- **2B (Ford Maverick GT)** — Spanishdude (Public domain) — [arquivo original](https://commons.wikimedia.org/wiki/File:1974_Brazilian_Ford_Maverick_GT_(Four-Barrel).jpg)
+- **2C (VW Variant II)** — Jack O'Neill (CC BY-SA 3.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Variant_Brasil_Frente_alta.jpg)
+- **2D (VW Brasília)** — Reginaldo reginaldodecampinas.com (Public domain) — [arquivo original](https://commons.wikimedia.org/wiki/File:Brasilia_1973_8.jpg)
+- **3A (VW Passat TS)** — Jeremy from Sydney, Australia (CC BY 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_B1_TS_(17533648094).jpg)
+- **3B (Puma GTE)** — Morven (GFDL) — [arquivo original](https://commons.wikimedia.org/wiki/File:Puma_500px.jpg)
+- **3C (Ford Corcel LDO)** — NaBUru38 (CC BY 3.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Ford_Corcel_II_-_front.JPG)
+- **3D (Fiat 147 Rallye)** — order_242 from Chile (CC BY-SA 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Fiat_147_1300_GL_1980_(9989101174).jpg)
+- **4A (Chevrolet Opala Diplomata)** — Rodrigo de Almeida Fraga de Oliveira (CC BY 3.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:1985-87_Chevrolet_Diplomata_sedan_in_black.jpg)
+- **4B (VW Voyage S)** — Py4nf (CC BY 4.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Voyage1982.jpg)
+- **4C (Ford Del Rey)** — order_242 from Chile (CC BY-SA 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Ford_Del_Rey_1982_%2810546603165%29.jpg)
+- **4D (VW Gol S)** — Diego HC (GFDL) — [arquivo original](https://commons.wikimedia.org/wiki/File:Volkswagen_Gol_Mk_I.jpg)
+- **5A (Fiat Uno 1.5R)** — order_242 from Chile (CC BY-SA 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File%3AFiat_Uno_1.6_R_1992_%2816983903860%29.jpg)
+- **5B (VW Parati GLS)** — raul (CC BY-SA 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Volkswagen_Parati_GL_1990.jpg)
+- **5C (Chevrolet Monza SL/E)** — NaBUru38 (CC BY-SA 4.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_1.8_SR_sedan_in_Punta_del_Este_01.JPG)
+- **5D (Ford Escort XR3)** — Just a Man (CC BY 4.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:AutoCl%C3%A1sica_2026._Ford_Escort_XR3_1992.jpg)
+- **6A (VW Gol GTi)** — Ralf Roletschek (FAL) — [arquivo original](https://commons.wikimedia.org/wiki/File:14-01-18-autostadt-zeithaus-RalfR-152.jpg)
+- **6B (VW Santana GLS)** — order_242 from Chile (CC BY-SA 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Volkswagen_Santana_1.8_GLS_1987_(14357727930).jpg)
+- **6C (Chevrolet Kadett GS)** — Gonce (CC BY-SA 4.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Chevrolet_kadett.jpg)
+- **6D (Chevrolet Caravan Diplomata)** — Bruno Kussler Marques from Uberlandia, Brazil (CC BY 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Chevrolet_Opala_Caravan_late.jpg)
+- **7A (Chevrolet Monza 500 EF)** — Goautos Classificados (CC BY 3.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_2.0_SLE_2-dr.jpg)
+- **7B (Ford Verona GLX)** — Diego HC (GFDL) — [arquivo original](https://commons.wikimedia.org/wiki/File:Ford_Verona.jpg)
+- **7C (Fiat Uno Mille)** — Vauxford (CC BY-SA 4.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:1988_Fiat_Uno_45_1.0.jpg)
+- **7D (Gurgel BR-800)** — Frenz 69 (CC BY-SA 3.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Gurgel_BR-800.JPG)
+- **8A (Fiat Elba CSL)** — Olimor (Public domain) — [arquivo original](https://commons.wikimedia.org/wiki/File:Fiat_elba.jpg)
+- **8B (VW Passat GTS Pointer)** — André Grigorevski (CC BY 4.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Passat_GTS_Pointer_1987.jpg)
+- **8C (VW Fusca 1600)** — Álvaro Ibáñez from Madrid, Spain (CC BY 2.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Volkswagen_Beetle_3.jpg)
+- **8D (Ford Pampa L 4x4)** — Mario Roberto Duran Ortiz (CC BY-SA 3.0) — [arquivo original](https://commons.wikimedia.org/wiki/File:Ford_Pampa_1,6_Alcool_in_Brazil.jpg)
+
+Licenças: Creative Commons (CC BY, CC BY-SA), GFDL (GNU Free Documentation License), FAL (Free Art License) e domínio público. Alterações: recorte e redimensionamento.

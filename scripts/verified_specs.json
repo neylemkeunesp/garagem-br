@@ -1,0 +1,453 @@
+{
+  "method": "Consumo rodoviário convertido para L/100 km (100 / km/l, menor vence). Peso em kg (menor vence). Letras A–D dentro de cada grupo ordenadas por força relativa; TRUNFO em 1D.",
+  "cards": {
+    "1A": {
+      "name": "Chevrolet Chevette",
+      "version": "1.4",
+      "year": 1973,
+      "values": {
+        "potencia": 68,
+        "vmax": 140,
+        "zeroa100": 19.1,
+        "consumo": 7.1,
+        "peso": 880
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/chevrolet/chevette-1-4-1973"
+    },
+    "1B": {
+      "name": "Fiat 147 L",
+      "version": "1.05",
+      "year": 1976,
+      "values": {
+        "potencia": 55,
+        "vmax": 136,
+        "zeroa100": 19.4,
+        "consumo": 5.5,
+        "peso": 780
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/fiat/147-l-1-050-1976"
+    },
+    "1C": {
+      "name": "VW Fusca 1300",
+      "version": "1.3",
+      "year": 1970,
+      "values": {
+        "potencia": 46,
+        "vmax": 112,
+        "zeroa100": 33.6,
+        "consumo": 8.3,
+        "peso": 780
+      },
+      "source": "Quatro Rodas (comparativo VW 1300 L) / Carros na Web",
+      "sourceUrl": "https://quatrorodas.abril.com.br/materia/comparativo-fusca-x-fiat-147-x-brasilia-x-chevette"
+    },
+    "1D": {
+      "name": "Dodge Charger R/T",
+      "version": "5.2 V8",
+      "year": 1971,
+      "values": {
+        "potencia": 215,
+        "vmax": 180,
+        "zeroa100": 9.5,
+        "consumo": 12.5,
+        "peso": 1525
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/dodge/charger-r-t-5-2-v8-1971"
+    },
+    "2A": {
+      "name": "Chevrolet Opala SS",
+      "version": "4.1 6c",
+      "year": 1976,
+      "values": {
+        "potencia": 171,
+        "vmax": 190,
+        "zeroa100": 11.7,
+        "consumo": 12.5,
+        "peso": 1172
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/chevrolet/opala-coupe-ss-4-1-1976"
+    },
+    "2B": {
+      "name": "Ford Maverick GT",
+      "version": "4.9 V8",
+      "year": 1974,
+      "values": {
+        "potencia": 197,
+        "vmax": 182,
+        "zeroa100": 10.8,
+        "consumo": 16.7,
+        "peso": 1390
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/ford/maverick-gt-4-9-v8-1974"
+    },
+    "2C": {
+      "name": "VW Variant II",
+      "version": "1.6",
+      "year": 1978,
+      "values": {
+        "potencia": 67,
+        "vmax": 138,
+        "zeroa100": 19.2,
+        "consumo": 7.7,
+        "peso": 970
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/variant-ii-1-6-1978"
+    },
+    "2D": {
+      "name": "VW Brasília",
+      "version": "1.6",
+      "year": 1973,
+      "values": {
+        "potencia": 60,
+        "vmax": 130,
+        "zeroa100": 20.2,
+        "consumo": 9.1,
+        "peso": 890
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/brasilia-1-6-1973"
+    },
+    "3A": {
+      "name": "VW Passat TS",
+      "version": "1.6",
+      "year": 1976,
+      "values": {
+        "potencia": 96,
+        "vmax": 160,
+        "zeroa100": 13.1,
+        "consumo": 8.3,
+        "peso": 902
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/passat-ts-1-6-1976"
+    },
+    "3B": {
+      "name": "Puma GTE",
+      "version": "1.6",
+      "year": 1976,
+      "values": {
+        "potencia": 70,
+        "vmax": 158,
+        "zeroa100": 16.7,
+        "consumo": 7.7,
+        "peso": 785
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/puma/gte-1-6-1976"
+    },
+    "3C": {
+      "name": "Ford Corcel LDO",
+      "version": "1.6",
+      "year": 1979,
+      "values": {
+        "potencia": 90,
+        "vmax": 154,
+        "zeroa100": 16.5,
+        "consumo": 7.7,
+        "peso": 970
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/ford/corcel-ldo-1-6-1979"
+    },
+    "3D": {
+      "name": "Fiat 147 Rallye",
+      "version": "1.3",
+      "year": 1979,
+      "values": {
+        "potencia": 72,
+        "vmax": 145,
+        "zeroa100": 17.6,
+        "consumo": 7.8,
+        "peso": 796
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/fiat/147-rallye-1-3-1979"
+    },
+    "4A": {
+      "name": "Chevrolet Opala Diplomata",
+      "version": "4.1 álcool",
+      "year": 1985,
+      "values": {
+        "potencia": 135,
+        "vmax": 176,
+        "zeroa100": 11.9,
+        "consumo": 14.3,
+        "peso": 1341
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/chevrolet/opala-diplomata-4-1-1985"
+    },
+    "4B": {
+      "name": "VW Voyage S",
+      "version": "1.6 álcool",
+      "year": 1983,
+      "values": {
+        "potencia": 81,
+        "vmax": 154,
+        "zeroa100": 15.3,
+        "consumo": 8.4,
+        "peso": 891
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/voyage-s-1-6-1983"
+    },
+    "4C": {
+      "name": "Ford Del Rey",
+      "version": "1.6 álcool",
+      "year": 1982,
+      "values": {
+        "potencia": 73,
+        "vmax": 153,
+        "zeroa100": 17.2,
+        "consumo": 8.3,
+        "peso": 1006
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/ford/del-rey-1-6-1982"
+    },
+    "4D": {
+      "name": "VW Gol S",
+      "version": "1.6 álcool",
+      "year": 1982,
+      "values": {
+        "potencia": 62,
+        "vmax": 140,
+        "zeroa100": 17.7,
+        "consumo": 9.1,
+        "peso": 810
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/gol-s-1-6-1982"
+    },
+    "5A": {
+      "name": "Fiat Uno 1.5R",
+      "version": "1.5",
+      "year": 1987,
+      "values": {
+        "potencia": 85,
+        "vmax": 181,
+        "zeroa100": 10.5,
+        "consumo": 9.4,
+        "peso": 859
+      },
+      "source": "Carros na Web (Uno 1.5R 1987)",
+      "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=18864"
+    },
+    "5B": {
+      "name": "VW Parati GLS",
+      "version": "1.8",
+      "year": 1988,
+      "values": {
+        "potencia": 95,
+        "vmax": 161,
+        "zeroa100": 12.3,
+        "consumo": 7.4,
+        "peso": 970
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/parati-gls-1-8-1988"
+    },
+    "5C": {
+      "name": "Chevrolet Monza SL/E",
+      "version": "1.8 álcool",
+      "year": 1986,
+      "values": {
+        "potencia": 95,
+        "vmax": 157,
+        "zeroa100": 13.1,
+        "consumo": 9.1,
+        "peso": 1075
+      },
+      "source": "Ficha Completa (Monza SL/E 1.8 1986, álcool)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/chevrolet/monza-sl-e-1-8-1986"
+    },
+    "5D": {
+      "name": "Ford Escort XR3",
+      "version": "1.6 álcool",
+      "year": 1988,
+      "values": {
+        "potencia": 86.1,
+        "vmax": 158,
+        "zeroa100": 13.1,
+        "consumo": 9.4,
+        "peso": 970
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/ford/escort-xr3-1-6-1988"
+    },
+    "6A": {
+      "name": "VW Gol GTi",
+      "version": "2.0",
+      "year": 1989,
+      "values": {
+        "potencia": 120,
+        "vmax": 185,
+        "zeroa100": 8.8,
+        "consumo": 7.5,
+        "peso": 997
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/gol-gti-2-0-1989"
+    },
+    "6B": {
+      "name": "VW Santana GLS",
+      "version": "2.0",
+      "year": 1989,
+      "values": {
+        "potencia": 110,
+        "vmax": 180,
+        "zeroa100": 12.1,
+        "consumo": 8.3,
+        "peso": 1080
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/santana-gls-2-0-1989"
+    },
+    "6C": {
+      "name": "Chevrolet Kadett GS",
+      "version": "2.0 álcool",
+      "year": 1989,
+      "values": {
+        "potencia": 110,
+        "vmax": 171,
+        "zeroa100": 11.2,
+        "consumo": 11.2,
+        "peso": 1054
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/chevrolet/kadett-gs-2-0-1989"
+    },
+    "6D": {
+      "name": "Chevrolet Caravan Diplomata",
+      "version": "4.1 álcool",
+      "year": 1988,
+      "values": {
+        "potencia": 135,
+        "vmax": 176,
+        "zeroa100": 11.3,
+        "consumo": 15.2,
+        "peso": 1336
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/chevrolet/caravan-diplomata-4-1-1988"
+    },
+    "7A": {
+      "name": "Chevrolet Monza 500 EF",
+      "version": "Classic SE 2.0",
+      "year": 1990,
+      "values": {
+        "potencia": 116,
+        "vmax": 173,
+        "zeroa100": 10.8,
+        "consumo": 7.2,
+        "peso": 1160
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/chevrolet/monza-classic-se-500-ef-2-0-1990"
+    },
+    "7B": {
+      "name": "Ford Verona GLX",
+      "version": "1.8",
+      "year": 1990,
+      "values": {
+        "potencia": 93,
+        "vmax": 165,
+        "zeroa100": 12.0,
+        "consumo": 6.4,
+        "peso": 970
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/ford/verona-glx-1-8-1990"
+    },
+    "7C": {
+      "name": "Fiat Uno Mille",
+      "version": "1.0",
+      "year": 1990,
+      "values": {
+        "potencia": 48.5,
+        "vmax": 139,
+        "zeroa100": 17.4,
+        "consumo": 6.7,
+        "peso": 798
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/fiat/uno-mille-1-0-1990"
+    },
+    "7D": {
+      "name": "Gurgel BR-800",
+      "version": "0.8",
+      "year": 1988,
+      "values": {
+        "potencia": 30,
+        "vmax": 107,
+        "zeroa100": 43.5,
+        "consumo": 5.4,
+        "peso": 650
+      },
+      "source": "Quatro Rodas (teste dez/1988) / manual Gurgel (30 cv)",
+      "sourceUrl": "https://quatrorodas.abril.com.br/noticias/grandes-brasileiros-gurgel-br-800"
+    },
+    "8A": {
+      "name": "Fiat Elba CSL",
+      "version": "1.5",
+      "year": 1989,
+      "values": {
+        "potencia": 82,
+        "vmax": 158,
+        "zeroa100": 14.1,
+        "consumo": 7.4,
+        "peso": 930
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/fiat/elba-csl-1-5-1989"
+    },
+    "8B": {
+      "name": "VW Passat GTS Pointer",
+      "version": "1.8 álcool",
+      "year": 1984,
+      "values": {
+        "potencia": 92,
+        "vmax": 166,
+        "zeroa100": 13.4,
+        "consumo": 9.3,
+        "peso": 980
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/passat-gts-pointer-1-8-1984"
+    },
+    "8C": {
+      "name": "VW Fusca 1600",
+      "version": "1.6 álcool",
+      "year": 1986,
+      "values": {
+        "potencia": 57,
+        "vmax": 137,
+        "zeroa100": 16.0,
+        "consumo": 9.2,
+        "peso": 800
+      },
+      "source": "Ficha Completa (álcool, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/volkswagen/fusca-1600-1986"
+    },
+    "8D": {
+      "name": "Ford Pampa L 4x4",
+      "version": "1.6 4x4",
+      "year": 1989,
+      "values": {
+        "potencia": 62.7,
+        "vmax": 140,
+        "zeroa100": 20.0,
+        "consumo": 8.3,
+        "peso": 1104
+      },
+      "source": "Ficha Completa (gasolina, consumo rod.)",
+      "sourceUrl": "https://www.fichacompleta.com.br/carros/ford/pampa-l-1-6-4x4-1989"
+    }
+  }
+}
