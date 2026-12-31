@@ -501,7 +501,7 @@ function renderCard(card, opts = {}) {
         </span>
       </div>
       <div class="car-visual">
-        <div class="car-photo">
+        <div class="car-photo" style="${card.image ? `--photo-img:url('${import.meta.env.BASE_URL + card.image}')` : ''}">
           ${card.image ? `<img src="${esc(import.meta.env.BASE_URL + card.image)}" alt="${esc(card.name)}" loading="lazy" onerror="this.parentElement.classList.add('failed')" />` : ''}
           <div class="car-emoji-fallback">${card.emoji}</div>
         </div>
@@ -546,17 +546,6 @@ function renderAIThinking() {
   bindTopbar();
 }
 
-function attrStrengthPct(card, a) {
-  const my = Number(card.values[a.key]);
-  let score = 0;
-  for (const c of data.cards) {
-    const v = Number(c.values[a.key]);
-    if (v === my) score += 0.5;
-    else if (a.direction === 'high' ? my > v : my < v) score += 1;
-  }
-  return Math.max(0, Math.min(100, Math.round((score / data.cards.length) * 100)));
-}
-
 function renderChoose() {
   const current = getCurrentPlayer(state);
   const card = current.pile[0];
@@ -593,18 +582,16 @@ function renderChoose() {
           <div class="panel choose-panel">
             <div class="panel-head">
               <h2>Escolha o atributo</h2>
-              <p>▲ maior vence • ▼ menor vence <span class="strength-hint">• barrinha = força no baralho</span></p>
+              <p>▲ maior vence • ▼ menor vence</p>
             </div>
             <div class="attr-buttons">
               ${data.attributes.map((a) => {
                 const dir = selectedAttr === a.key && pendingNitro ? (a.direction === 'high' ? 'low' : 'high') : a.direction;
-                const strength = attrStrengthPct(card, a);
                 return `
                   <button type="button" class="attr-btn ${selectedAttr === a.key ? 'selected' : ''}" data-attr="${a.key}">
                     <span class="attr-btn-icon">${attrIcon(a.key)}</span>
                     <span class="attr-btn-main">
                       <span class="attr-btn-label">${esc(a.label)}</span>
-                      <span class="attr-strength" aria-hidden="true" title="Força no baralho: ${strength}%"><span class="attr-strength-fill" style="width:${strength}%"></span></span>
                       <span class="attr-btn-value">${esc(formatValue(card.values[a.key], a))}</span>
                     </span>
                     <span class="attr-btn-dir ${dir}">${dir === 'high' ? '▲ maior' : '▼ menor'}</span>
